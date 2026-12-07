@@ -3,8 +3,8 @@
   <Properties>
     <Name>Accurate Earth for VP</Name>
     <Stability>Stable</Stability>
-    <Teaser>The real Earth from measured data, on the familiar world map, for Vox Populi.</Teaser>
-    <Description>The real Earth on the familiar Miller world map (180 x 90), built from measured elevation, climate, vegetation and river data. True start locations for all 43 Vox Populi civilizations and all 120 city states. Resources by Vox Populi's own placement, or in their real-world regions (map option). Works with the 32-bit game and the 64-bit patch.[NEWLINE][NEWLINE]Choose "Accurate Earth for VP" as the map type in the normal game setup.</Description>
+    <Teaser>The real Earth from measured data, for Vox Populi.</Teaser>
+    <Description>The real Earth on the Miller projection (180 x 90), built from measured elevation, climate, vegetation and river data. True start locations for all 43 Vox Populi civilizations and all 120 city states. Resources by Vox Populi's own placement, or in their IRL regions (map option).[NEWLINE][NEWLINE]Choose "Accurate Earth for VP" as the map type in the normal game setup.</Description>
     <Authors>Alpakinator</Authors>
     <HideSetupGame>0</HideSetupGame>
     <AffectsSavedGames>0</AffectsSavedGames>
@@ -25,8 +25,8 @@
   <References />
   <Blocks />
   <Files>
-    <File md5="63C4B0C3D285AFB32D429AEB165DA21D" import="1">Mapscripts/AccurateEarth.lua</File>
-    <File md5="D48E54A892F2C2DC5A40E64FF11FB237" import="0">README.txt</File>
+    <File md5="1ABBC1970A7215C4C5F90164B1DF7CD8" import="1">Mapscripts/AccurateEarth.lua</File>
+    <File md5="6706849D5AE02B37C62A042BBB8D1806" import="0">README.txt</File>
   </Files>
   <Actions />
   <EntryPoints>

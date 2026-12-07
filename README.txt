@@ -1,7 +1,7 @@
 Accurate Earth for Vox Populi
 =============================
 
-The real Earth as a Vox Populi map, built from measured data, on the familiar world map.
+The real Earth as a Vox Populi map, built from measured data, on the Miller projection.
 It is a map script: pick "Accurate Earth for VP" as the map type in the normal game setup.
 
   Accurate Earth    180 x 90 (16,200 plots). Works with the 32-bit game and with the 64-bit patch
@@ -38,10 +38,10 @@ Measured in the game on 2026-12-01 (game exe build of 2026-11-19, Vox Populi 5.5
 
 THE MAP
 -------
-Projection: Miller's, the familiar world map of atlases and classrooms. Longitude is uniform and
+Projection: Miller's, the world map of atlases and classrooms. Longitude is uniform and
 the map wraps east-west; parallels and meridians are straight lines, and the map runs from 56 S
 (Cape Horn) to 74 N, where Miller's own proportions fill the 2:1 grid, so no shape is stretched
-either way. Europe, the Mediterranean and the north have their familiar proportions; as on any
+either way. Europe, the Mediterranean and the north keep their shapes; as on any
 world map, the far north is drawn larger than its true area. Antarctica and the high Arctic islands
 (Svalbard, northern Greenland) are left off; the seam runs through the Bering Strait.
 

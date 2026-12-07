@@ -2,7 +2,7 @@
 -- Accurate Earth for VP v.1
 --
 -- The real Earth for Vox Populi, built from measured data on the Miller
--- projection, the familiar world map of atlases: longitude is uniform, rows
+-- projection, the world map of atlases: longitude is uniform, rows
 -- are uniform in Miller's y between -56 and 74.3924 degrees, and shapes
 -- are drawn without stretching either way.
 --
@@ -508,7 +508,7 @@ function GetMapScriptInfo()
 	resources.SortPriority = 1;
 	return {
 		Name = "Accurate Earth for VP v.1",
-		Description = "The real Earth at 180x90 on the Miller projection, accurately based on real-world data. True start locations.",
+		Description = "The real Earth at 180x90 on the Miller projection, accurately based on IRL data. True start locations.",
 		IsAdvancedMap = false,
 		SupportsMultiplayer = true,
 		IconIndex = 3,					-- the Earth icon of the game's own Earth maps

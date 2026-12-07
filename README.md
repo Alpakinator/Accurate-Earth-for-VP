@@ -1,12 +1,12 @@
 # Accurate Earth for VP
 
-The real Earth as a [Vox Populi](https://github.com/VoxPopuliTeam/Vox-Populi) map for Civilization V, built from measured data on the familiar Miller world map: 180 x 90 plots, the largest map the game's exe handles soundly, 32-bit or with the 64-bit patch (VP64).
+The real Earth as a [Vox Populi](https://github.com/VoxPopuliTeam/Vox-Populi) map for Civilization V, built from measured data on the Miller projection: 180 x 90 plots, the largest map the game's exe handles soundly, 32-bit or with the 64-bit patch (VP64).
 
 ![The map](preview.png)
 
 - Land, relief, climate, vegetation, rivers and lakes from measured data: ETOPO elevation, climate and vegetation datasets, HydroRIVERS for the rivers (every river flows the way it really does), Natural Earth for coasts, islands and lakes.
 - True start locations for all 43 Vox Populi civilizations and all 120 city states, eased apart where capitals crowd, the same way in every game.
-- Resources by Vox Populi's own placement, or in their real-world regions (map option).
+- Resources by Vox Populi's own placement, or in their IRL regions (map option).
 
 ## Install
 
