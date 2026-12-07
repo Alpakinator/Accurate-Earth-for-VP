@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<Mod id="a86bec37-b6af-46da-a50c-25333a8c9bc4" version="1">
+<Mod id="a86bec37-b6af-46da-a50c-25333a8c9bc4" version="2">
   <Properties>
     <Name>Accurate Earth for VP</Name>
     <Stability>Stable</Stability>
@@ -25,8 +25,8 @@
   <References />
   <Blocks />
   <Files>
-    <File md5="1ABBC1970A7215C4C5F90164B1DF7CD8" import="1">Mapscripts/AccurateEarth.lua</File>
-    <File md5="6706849D5AE02B37C62A042BBB8D1806" import="0">README.txt</File>
+    <File md5="25388BCA534E3EF5976E19C99B15876B" import="1">Mapscripts/AccurateEarth.lua</File>
+    <File md5="D35DC746E6DD921B1E8ABC94B661EB95" import="0">README.txt</File>
   </Files>
   <Actions />
   <EntryPoints>

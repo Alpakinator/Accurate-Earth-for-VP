@@ -77,7 +77,7 @@ Everything on the map comes from data:
                              for the giants); and every river draining 5,000 km2 that passes within
                              10 km of a real capital, from a little above the city to its mouth
                              (the Orkhon at Karakorum, the Tiber, the Thames, the Moskva, the
-                             Potomac). So 82 of the 163 starts stand on a river, as their real
+                             Potomac). So 81 of the 163 starts stand on a river, as their real
                              cities do. Each river is laid along the plot edges nearest its real
                              course, and the build checks that 55 named rivers reach the sea at
                              their real mouths (the Dnipro the Black Sea, the Zambezi the Indian
@@ -94,6 +94,8 @@ Everything on the map comes from data:
                              Dsc, Dsd, Dwc, Dwd tundra (with forest, the taiga); BW desert; BS,
                              the tropics and the dry-summer climates (Cs, Dsa, Dsb) plains; the
                              rest grassland. A plot takes the terrain covering most of its land.
+                             Tundra with no month above 10 C and its coldest month below 0 C is
+                             snow too: the high Arctic, not the Andes' mild Altiplano.
                              Forest and jungle follow the potential natural vegetation (Ramankutty
                              and Foley 1999: what grew there before farming) and the ERA5
                              1991-2020 climate.
