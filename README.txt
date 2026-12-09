@@ -67,7 +67,9 @@ Everything on the map comes from data:
   lakes                      Natural Earth 10m. A lake of a fifth of a plot or more gets a plot,
                              the same bar as islands (Vänern, Issyk-Kul, Reindeer Lake). Reservoirs
                              are left out (modern dams over river valleys), and so are Australia's
-                             salt lakes (Eyre, Torrens: playas, dry in most years).
+                             salt lakes (Eyre, Torrens: playas, dry in most years). Lake Texcoco,
+                             drained since, is on the map as Tenochtitlan knew it: one plot of the
+                             Valley of Mexico, the Aztecs' start beside it.
   rivers                     HydroRIVERS (WWF HydroSHEDS): the world's rivers traced from elevation
                              data, each stretch knowing the stretch it flows into, so every river
                              flows the way it really does and joins the river it really joins.
@@ -77,7 +79,7 @@ Everything on the map comes from data:
                              for the giants); and every river draining 5,000 km2 that passes within
                              10 km of a real capital, from a little above the city to its mouth
                              (the Orkhon at Karakorum, the Tiber, the Thames, the Moskva, the
-                             Potomac). So 81 of the 163 starts stand on a river, as their real
+                             Potomac). So 83 of the 163 starts stand on a river, as their real
                              cities do. Each river is laid along the plot edges nearest its real
                              course, and the build checks that 55 named rivers reach the sea at
                              their real mouths (the Dnipro the Black Sea, the Zambezi the Indian
@@ -88,6 +90,10 @@ Everything on the map comes from data:
                              desert (the Tarim) is left out, and one whose real lake is too thin
                              for the grid (Baikal) runs on past it to the sea its water reaches.
                              The White Nile leaves from the Lake Victoria wonder's plot.
+                             The Thames is laid by hand: on this grid London is a plot from the
+                             sea and the river too short to lay from its course, so it runs due
+                             east along London's north side to the sea, and London starts on the estuary
+                             plot, at the line its true point lies on.
   terrain and features       Terrain is the real Koeppen-Geiger climate of 1991-2020 (Beck et al.
                              2023, Scientific Data 10:724, 0.1 degree), each class turned into
                              terrain by Climatic's table: EF snow; ET and the subarctic Dfc, Dfd,
@@ -138,7 +144,8 @@ MAP OPTIONS
                        founding gap (three empty plots between a major civilization and any other
                        start): over their own land, never across water or mountains, within their
                        own country (today's borders) where it has room, on the coast if they began
-                       there, and keeping their arrangement (Venice stays north of Rome). The
+                       there (and inland if they did: Berlin), on a river if they began on one
+                       (Warsaw on the Vistula), and keeping their arrangement (Venice stays north of Rome). The
                        same civilizations always get the same plots, whichever one you play and
                        whatever the game's seed. City states are then eased the same way among
                        the capitals
@@ -152,7 +159,11 @@ MAP OPTIONS
                        multiplayer game makes the same swap. Bucharest is swapped whenever the
                        Huns are in the game. Lua.log lists every move and swap.
                        Venice always keeps its true plot, so Rome's scouts can leave Italy
-                       northwards; Austria and the Huns ease round it.
+                       northwards; Austria and the Huns ease round it. The Huns, whose court
+                       no one has found, start in Transylvania, so Austria keeps a plot by
+                       Vienna. Denmark starts on Jutland's north tip (the grid's Jutland is
+                       one plot, and Copenhagen's plot is sea) and Sweden on the mainland by
+                       Stockholm; both keep their plots in crowded games.
                        When Byzantium is in the game it keeps Constantinople and the Ottomans
                        start at Ankara instead (their first city is still named by the game's
                        own list).
